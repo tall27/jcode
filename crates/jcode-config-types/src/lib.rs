@@ -513,7 +513,7 @@ pub struct DisplayConfig {
     pub queue_mode: bool,
     /// Automatically reload the remote server when a newer server binary is detected (default: true)
     pub auto_server_reload: bool,
-    /// Capture mouse events (default: true). Enables scroll wheel but disables terminal selection.
+    /// Capture mouse events (default: false). Enables scroll wheel but disables native terminal text selection/copy.
     pub mouse_capture: bool,
     /// Enable debug socket for external control (default: false)
     pub debug_socket: bool,
@@ -556,7 +556,7 @@ impl Default for DisplayConfig {
             pin_images: true,
             queue_mode: false,
             auto_server_reload: true,
-            mouse_capture: true,
+            mouse_capture: false,
             debug_socket: false,
             centered: false,
             show_thinking: false,

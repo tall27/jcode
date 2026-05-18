@@ -99,8 +99,9 @@ queue_mode = false
 # Automatically reload the remote server when a newer server binary is detected (default: true)
 auto_server_reload = true
 
-# Capture mouse events (enables scroll wheel; disables terminal text selection)
-mouse_capture = true
+# Capture mouse events (enables scroll wheel, but disables normal terminal text selection/copy).
+# Default is false so selecting text with the mouse and copying via the terminal works.
+mouse_capture = false
 
 # Enable debug socket for external control/testing (default: false)
 debug_socket = false
